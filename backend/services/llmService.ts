@@ -36,7 +36,7 @@ export class LLMService {
       apiKey,
       httpOptions: {
         headers: {
-          'User-Agent': 'aistudio-build',
+          'User-Agent': 'latex-resume-builder/1.0.0',
         },
       },
     });

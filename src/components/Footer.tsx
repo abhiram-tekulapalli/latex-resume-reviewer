@@ -21,7 +21,7 @@ export const Footer: React.FC<Props> = ({ onNavigate }) => {
 
         <div className="flex items-center gap-5 text-stone-400">
           <a
-            href="https://github.com/aistudio/latex-resume-builder"
+            href="https://github.com/latex-resume-builder/latex-resume-builder"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-stone-200 transition-colors"
