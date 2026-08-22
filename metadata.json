@@ -1,0 +1,6 @@
+{
+  "name": "LaTeX Resume Builder",
+  "description": "Open-source AI-powered LaTeX resume builder with job description analysis, template management, and PDF compilation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

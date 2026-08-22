@@ -1,0 +1,6 @@
+# Cloudflare Workers local development secrets (.dev.vars)
+# Copy this file to .dev.vars for use with `npx wrangler dev`
+
+GEMINI_API_KEY="YOUR_GEMINI_API_KEY"
+OPENAI_API_KEY=""
+LLM_PROVIDER="gemini"

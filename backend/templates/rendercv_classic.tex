@@ -1,0 +1,51 @@
+\documentclass[10pt, letterpaper]{article}
+\usepackage[margin=0.7in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\raggedright
+
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titleline{\hrule height 0.5pt}]
+\titlespacing*{\section}{0pt}{12pt}{4pt}
+
+\setlist[itemize]{leftmargin=14pt, topsep=2pt, itemsep=1.5pt}
+
+\begin{document}
+
+\begin{center}
+    {\Large \bfseries {{FULL_NAME}}} \\ \vspace{2pt}
+    \small {{LOCATION}} $|$ {{PHONE}} $|$ {{EMAIL}} $|$ \href{{{LINKEDIN}}}{LinkedIn} $|$ \href{{{GITHUB}}}{GitHub}
+\end{center}
+
+{{#SUMMARY}}
+\section{Summary}
+\small {{{SUMMARY}}}
+{{/SUMMARY}}
+
+\section{Education}
+{{EDUCATION_ITEMS}}
+
+\section{Professional Experience}
+{{EXPERIENCE_ITEMS}}
+
+\section{Technical Projects}
+{{PROJECT_ITEMS}}
+
+\section{Technical Skills}
+\small
+\begin{tabular}{@{}p{0.22\textwidth}p{0.75\textwidth}@{}}
+{{#LANGUAGES}}\textbf{Languages:} & {{LANGUAGES}} \\{{/LANGUAGES}}
+{{#FRAMEWORKS}}\textbf{Frameworks:} & {{FRAMEWORKS}} \\{{/FRAMEWORKS}}
+{{#DATABASES}}\textbf{Databases:} & {{DATABASES}} \\{{/DATABASES}}
+{{#TOOLS}}\textbf{Tools \& Software:} & {{TOOLS}} \\{{/TOOLS}}
+{{#CLOUD}}\textbf{Cloud Systems:} & {{CLOUD}} \\{{/CLOUD}}
+\end{tabular}
+
+{{#HAS_CERTIFICATIONS}}
+\section{Certifications}
+{{CERTIFICATION_ITEMS}}
+{{/HAS_CERTIFICATIONS}}
+
+\end{document}

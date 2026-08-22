@@ -1,0 +1,28 @@
+# Node dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+*.pdf
+*.tex.tmp
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Tectonic compiled assets & temp files
+.tectonic/
+bin/tectonic
+/tmp/latex-resume-*
+
+# Logs & OS artifacts
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+.idea/
+.vscode/

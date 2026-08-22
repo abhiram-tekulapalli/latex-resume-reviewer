@@ -1,0 +1,73 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{xcolor}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,      
+    urlcolor=blue!70!black,
+}
+
+\pagestyle{empty}
+\raggedright
+\raggedbottom
+
+% Custom section command for clean ATS line
+\newcommand{\resumesection}[1]{
+  \vspace{8pt}
+  {\large \bfseries \MakeUppercase{#1}}
+  \vspace{2pt}
+  \hrule
+  \vspace{4pt}
+}
+
+\setlist[itemize]{leftmargin=*,itemsep=1pt,topsep=1pt,parsep=0pt}
+
+\begin{document}
+
+% HEADER
+\begin{center}
+    {\huge \bfseries {{FULL_NAME}}} \\[4pt]
+    {{LOCATION}} \ \textbullet\ {{PHONE}} \ \textbullet\ {{EMAIL}} \\[2pt]
+    \href{{{LINKEDIN}}}{LinkedIn} \ \textbullet\ \href{{{GITHUB}}}{GitHub} \ \textbullet\ \href{{{PORTFOLIO}}}{Portfolio}
+\end{center}
+
+{{#SUMMARY}}
+\resumesection{Professional Summary}
+{{SUMMARY}}
+{{/SUMMARY}}
+
+% EXPERIENCE
+\resumesection{Work Experience}
+{{EXPERIENCE_ITEMS}}
+
+% EDUCATION
+\resumesection{Education}
+{{EDUCATION_ITEMS}}
+
+% PROJECTS
+\resumesection{Technical Projects}
+{{PROJECT_ITEMS}}
+
+% SKILLS
+\resumesection{Technical Skills}
+\begin{itemize}
+    {{#LANGUAGES}}\item \textbf{Languages:} {{LANGUAGES}}{{/LANGUAGES}}
+    {{#FRAMEWORKS}}\item \textbf{Frameworks \& Libraries:} {{FRAMEWORKS}}{{/FRAMEWORKS}}
+    {{#DATABASES}}\item \textbf{Databases:} {{DATABASES}}{{/DATABASES}}
+    {{#TOOLS}}\item \textbf{Tools \& Platforms:} {{TOOLS}}{{/TOOLS}}
+    {{#CLOUD}}\item \textbf{Cloud \& DevOps:} {{CLOUD}}{{/CLOUD}}
+    {{#OTHER_SKILLS}}\item \textbf{Other:} {{OTHER_SKILLS}}{{/OTHER_SKILLS}}
+\end{itemize}
+
+% CERTIFICATIONS
+{{#HAS_CERTIFICATIONS}}
+\resumesection{Certifications}
+{{CERTIFICATION_ITEMS}}
+{{/HAS_CERTIFICATIONS}}
+
+\end{document}

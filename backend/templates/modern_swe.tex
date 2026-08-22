@@ -1,0 +1,67 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.6in]{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{xcolor}
+
+\definecolor{primary}{RGB}{30, 58, 138}
+\definecolor{darkgray}{RGB}{51, 51, 51}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primary,
+    urlcolor=primary,
+}
+
+\pagestyle{empty}
+\raggedright
+
+\newcommand{\secheader}[1]{
+  \vspace{6pt}
+  {\large \bfseries \color{primary} #1}
+  \vspace{2pt}
+  {\color{primary}\hrule height 1pt}
+  \vspace{4pt}
+}
+
+\setlist[itemize]{leftmargin=*,itemsep=2pt,topsep=2pt,parsep=0pt}
+
+\begin{document}
+
+\begin{center}
+    {\huge \bfseries \color{primary} {{FULL_NAME}}} \\[4pt]
+    \color{darkgray}
+    {{LOCATION}} ~|~ {{PHONE}} ~|~ \href{mailto:{{EMAIL}}}{{EMAIL}} \\[3pt]
+    \href{{{LINKEDIN}}}{LinkedIn} ~|~ \href{{{GITHUB}}}{GitHub} ~|~ \href{{{PORTFOLIO}}}{Portfolio}
+\end{center}
+
+{{#SUMMARY}}
+\secheader{Summary}
+{{SUMMARY}}
+{{/SUMMARY}}
+
+\secheader{Experience}
+{{EXPERIENCE_ITEMS}}
+
+\secheader{Projects}
+{{PROJECT_ITEMS}}
+
+\secheader{Skills \& Expertise}
+\begin{itemize}
+    {{#LANGUAGES}}\item \textbf{Programming Languages:} {{LANGUAGES}}{{/LANGUAGES}}
+    {{#FRAMEWORKS}}\item \textbf{Frameworks \& Libraries:} {{FRAMEWORKS}}{{/FRAMEWORKS}}
+    {{#DATABASES}}\item \textbf{Databases \& Storage:} {{DATABASES}}{{/DATABASES}}
+    {{#TOOLS}}\item \textbf{Tools \& Infrastructure:} {{TOOLS}}{{/TOOLS}}
+    {{#CLOUD}}\item \textbf{Cloud \& Architecture:} {{CLOUD}}{{/CLOUD}}
+\end{itemize}
+
+\secheader{Education}
+{{EDUCATION_ITEMS}}
+
+{{#HAS_CERTIFICATIONS}}
+\secheader{Certifications}
+{{CERTIFICATION_ITEMS}}
+{{/HAS_CERTIFICATIONS}}
+
+\end{document}

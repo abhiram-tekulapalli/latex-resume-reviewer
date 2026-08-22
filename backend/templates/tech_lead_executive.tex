@@ -1,0 +1,53 @@
+\documentclass[10pt, letterpaper]{article}
+\usepackage[margin=0.6in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+
+\definecolor{navy}{RGB}{20, 35, 60}
+\definecolor{slate}{RGB}{70, 80, 95}
+
+\pagestyle{empty}
+\raggedright
+
+\titleformat{\section}{\color{navy}\large\bfseries\uppercase}{}{0em}{}[\color{slate}\hrule height 0.7pt]
+\titlespacing*{\section}{0pt}{11pt}{4pt}
+
+\setlist[itemize]{leftmargin=12pt, topsep=1pt, itemsep=1.5pt}
+
+\begin{document}
+
+\begin{center}
+    {\Huge \bfseries \color{navy} {{FULL_NAME}}} \\[2pt]
+    {\small \color{slate} {{LOCATION}} ~|~ {{PHONE}} ~|~ \href{mailto:{{EMAIL}}}{{EMAIL}} ~|~ \href{{{LINKEDIN}}}{LinkedIn} ~|~ \href{{{GITHUB}}}{GitHub}}
+\end{center}
+
+{{#SUMMARY}}
+\section{Executive Summary}
+\small {{{SUMMARY}}}
+{{/SUMMARY}}
+
+\section{Core Experience}
+{{EXPERIENCE_ITEMS}}
+
+\section{Key Technical Projects}
+{{PROJECT_ITEMS}}
+
+\section{Education \& Academic Background}
+{{EDUCATION_ITEMS}}
+
+\section{Domain Expertise \& Core Stack}
+\small
+{{#LANGUAGES}}\textbf{Languages:} {{LANGUAGES}} \\{{/LANGUAGES}}
+{{#FRAMEWORKS}}\textbf{Frameworks \& Libraries:} {{FRAMEWORKS}} \\{{/FRAMEWORKS}}
+{{#DATABASES}}\textbf{Databases \& Storage:} {{DATABASES}} \\{{/DATABASES}}
+{{#TOOLS}}\textbf{Platforms \& DevOps:} {{TOOLS}} \\{{/TOOLS}}
+{{#CLOUD}}\textbf{Cloud Infrastructure:} {{CLOUD}}{{/CLOUD}}
+
+{{#HAS_CERTIFICATIONS}}
+\section{Certifications \& Credentials}
+{{CERTIFICATION_ITEMS}}
+{{/HAS_CERTIFICATIONS}}
+
+\end{document}
